@@ -258,10 +258,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (action === "github")
       window.open("https://github.com/jayyant", "_blank");
     if (action === "linkedin")
-      window.open(
-        "https://www.linkedin.com/in/jayyant-jaju-58341a265/",
-        "_blank",
-      );
+      window.open("https://www.linkedin.com/in/jayyant-jaju/", "_blank");
     if (action === "leetcode")
       window.open("https://leetcode.com/u/ScuffyD/", "_blank");
     if (action === "behance")
