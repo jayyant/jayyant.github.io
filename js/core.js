@@ -167,6 +167,7 @@ document.addEventListener("DOMContentLoaded", () => {
       closeGamePopup();
       closeAbout();
       if (typeof closeVideoPopup === "function") closeVideoPopup();
+      if (typeof closeCertPopup === "function") closeCertPopup();
       subMenuFocused = false;
       return;
     }
@@ -566,6 +567,71 @@ document.addEventListener("DOMContentLoaded", () => {
   if (videoPopup)
     videoPopup.addEventListener("click", (e) => {
       if (e.target === videoPopup) closeVideoPopup();
+    });
+
+  // ════════════════════════════════════════════════════
+  // CERTIFICATIONS
+  // ════════════════════════════════════════════════════
+  const certPopup = document.getElementById("cert-popup");
+  const certPopupClose = document.getElementById("cert-popup-close");
+  const certPopupMedia = document.getElementById("cert-popup-media");
+  const certPopupTitle = document.getElementById("cert-popup-title");
+  const certPopupIssuer = document.getElementById("cert-popup-issuer");
+  const certPopupLink = document.getElementById("cert-popup-link");
+
+  document.querySelectorAll(".cert-card").forEach((card) => {
+    const img = card.querySelector(".cert-thumb img");
+
+    // Show a tidy placeholder until the certificate image is uploaded
+    if (img) {
+      const markMissing = () => card.classList.add("cert-missing");
+      img.addEventListener("error", markMissing);
+      if (img.complete && img.naturalWidth === 0) markMissing();
+    }
+
+    card.addEventListener("click", () => {
+      if (!certPopup) return;
+      const src = card.dataset.full || (img ? img.getAttribute("src") : "");
+      const title = card.dataset.title || "";
+
+      // PDFs open in an embedded viewer, images open full size
+      let media;
+      if (/\.pdf($|[?#])/i.test(src)) {
+        media = document.createElement("iframe");
+        media.src = src;
+        media.title = title;
+      } else {
+        media = document.createElement("img");
+        media.src = src;
+        media.alt = title;
+      }
+      certPopupMedia.replaceChildren(media);
+
+      certPopupTitle.textContent = title;
+      certPopupIssuer.textContent = card.dataset.issuer || "";
+      const link = card.dataset.link || "";
+      if (link) {
+        certPopupLink.href = link;
+        certPopupLink.classList.remove("hidden");
+      } else certPopupLink.classList.add("hidden");
+
+      certPopup.classList.add("visible");
+    });
+  });
+
+  function closeCertPopup() {
+    if (!certPopup) return;
+    certPopup.classList.remove("visible");
+    // clear after the fade so a PDF viewer stops loading
+    setTimeout(() => {
+      if (!certPopup.classList.contains("visible"))
+        certPopupMedia.replaceChildren();
+    }, 350);
+  }
+  if (certPopupClose) certPopupClose.addEventListener("click", closeCertPopup);
+  if (certPopup)
+    certPopup.addEventListener("click", (e) => {
+      if (e.target === certPopup) closeCertPopup();
     });
 
   // Resize recalc
