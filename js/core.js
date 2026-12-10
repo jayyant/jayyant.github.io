@@ -450,7 +450,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
       videoPopupTitle.textContent = card.dataset.title;
 
-      videoPopupDesc.textContent = card.dataset.desc;
+      // Use the detailed sectioned write-up if the card has one,
+      // otherwise fall back to the short data-desc text.
+      const details = card.querySelector("template.pp-details");
+      if (details) {
+        videoPopupDesc.replaceChildren(details.content.cloneNode(true));
+      } else {
+        videoPopupDesc.textContent = card.dataset.desc;
+      }
+      const popupBody = document.getElementById("video-popup-body");
+      if (popupBody) popupBody.scrollTop = 0;
 
       videoPopup.classList.add("visible");
     });

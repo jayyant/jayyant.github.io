@@ -858,6 +858,41 @@ body {
     object-fit: cover; display: block; background: #000;
 }
 #video-popup-body { padding: 18px 22px 22px; }
+
+/* Long write-ups: video stays pinned at the top, text scrolls below it */
+#video-popup-inner {
+    display: flex;
+    flex-direction: column;
+    max-height: 90vh;
+}
+#video-popup-player { flex-shrink: 0; }
+#video-popup-body {
+    overflow-y: auto;
+    min-height: 0;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(160,210,255,0.3) transparent;
+}
+#video-popup-body::-webkit-scrollbar { width: 4px; }
+#video-popup-body::-webkit-scrollbar-thumb { background: rgba(160,210,255,0.3); border-radius: 2px; }
+
+/* Sectioned project details */
+.pp-section + .pp-section {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(160, 210, 255, 0.15);
+}
+.pp-heading {
+    font-family: var(--title-font);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--accent); opacity: 0.8;
+    margin: 0 0 8px;
+}
+.pp-section p { margin: 0; }
+.pp-section ul { margin: 0; padding-left: 18px; }
+.pp-section li { margin-bottom: 4px; }
+.pp-section li::marker { color: var(--accent); }
+.pp-tags { display: flex; flex-wrap: wrap; gap: 8px; }
 #video-popup-close {
     position: absolute; top: 10px; right: 12px; z-index: 2;
     background: rgba(0,0,0,0.55); border: 1px solid rgba(255,255,255,0.2);

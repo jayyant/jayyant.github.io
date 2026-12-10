@@ -151,8 +151,8 @@
               class="sub-item"
               data-type="project"
               data-title="Encryption Checker"
-              data-desc="In a pre-existing github repository containing a chatapp built in React and NodeJS, I added local LAN hosting, end-to-end encryption, and built a cybersecurity tool that checks for said encryption and determines whether your messages are safe or not."
-              data-tech="NodeJS, React, CryptoJS, JavaScript, HTML, CSS, WireShark"
+              data-desc="I took an existing real-time chat app built in React and Node.js and extended it with LAN hosting, so anyone on the same network can join and chat. I then secured it with hybrid encryption: each client exchanges a fresh AES key with the server over RSA-OAEP, and every message is sent AES-CBC encrypted with its own IV, so traffic is unreadable in transit. Finally, I built a security tool that joins the chat, captures live messages and reports whether they are encrypted or sent in plaintext. I confirmed its results by inspecting the network traffic in Wireshark."
+              data-tech="JavaScript, React, Node.js, Express, Socket.IO, node-forge, Wireshark"
               data-link="https://github.com/jayyant/Chatify"
             >
               <img src="assets/endtoend.png" class="sub-icon" alt="" />
@@ -163,7 +163,7 @@
               class="sub-item"
               data-type="project"
               data-title="Portfolio Website"
-              data-desc="The website you're on right now! I built this using HTML, CSS and JS and serves as a frontend project as it has stylized graphics"
+              data-desc="The website you're on right now! A portfolio styled after the PlayStation Portable's XMB menu, built from scratch in plain HTML, CSS and JavaScript with no frameworks. It has a horizontal carousel with scrolling submenus that works with mouse, keyboard arrows, scroll wheel and touch swipes, plus animated popups, a video showcase that plays the focused clip, and a layout that adapts to mobile."
               data-tech="HTML, CSS, JavaScript"
               data-link="https://github.com/jayyant/jayyant.github.io"
             >
@@ -181,9 +181,9 @@
               data-type="game"
               data-title="Cosmic Recoil"
               data-logo="assets/cosmic_recoil_icon.png"
-              data-desc="Standalone VR game developed in Unreal Engine 5.9.0 that follows an astronaut soldier trying to get to a rescue ship. Puzzle/Platformer game with realistic graphics."
+              data-desc="A standalone VR puzzle-platformer for Meta Quest 3, made in Unreal Engine 5.9 in a team of 2. You play an astronaut soldier stranded on a wrecked space station, fighting your way to a rescue ship in zero gravity, where your shotgun's recoil is how you move. Across 4 levels you use a gravity glove, keycards, power cells and airlocks to solve puzzles while dodging turrets, laser gates and shock drones. It has hand tracking and haptics, and is optimized to run smoothly on the headset itself."
               data-engine="Unreal Engine 5"
-              data-tech="UE5 Blueprint system, Blender, Photoshop"
+              data-tech="UE5 Blueprints, OpenXR, Niagara, Meta Quest 3, Blender, Photoshop"
               data-link="https://juffydev.itch.io/cosmic-recoil-vr"
             >
               <img src="assets/cosmic_recoil_icon.png" class="sub-icon" />
@@ -195,9 +195,9 @@
               data-type="game"
               data-title="Degrees to Death"
               data-logo="assets/degrees_to_death_logo.png"
-              data-desc="A 3D Survival/Psychological Thriller/Immersive Sim game built in Godot 4. My first ever 3D game built start to finish in 2 months. Uses my own custom 3D models, visual style, unique gameplay mechanics, 2D assets, 2D visuals. It is set in a data center and your goal is to finish your tasks and escape before you run out of time."
+              data-desc="A 3D survival / psychological thriller / immersive sim built in Godot 4, and my first 3D game made start to finish, in 2 months. You work a shift in a data center where you have to finish your tasks and escape before time runs out. The story unfolds through in-world computer terminals you can actually use and video sequences played inside the game world. Every 3D model, texture, UI element, video and sound is my own, and the gameplay mechanics were designed from scratch."
               data-engine="Godot Game Engine"
-              data-tech="GDScript, Blender, Photoshop, Premiere Pro, InkScape, Bandlabs"
+              data-tech="GDScript, Blender, Photoshop, Premiere Pro, Inkscape, BandLab"
               data-link="https://juffydev.itch.io/degrees-to-death"
             >
               <img
@@ -212,8 +212,8 @@
               data-type="game"
               data-title="Renegade"
               data-logo="assets/renegade_logo.png"
-              data-desc="A 2D sidescrolling platformer RPG built in Godot. Features unique pixel art, physics-based shooting mechanics and a branching storyline."
-              data-engine="Godot Game Engine"
+              data-desc="A 2D side-scrolling action platformer RPG made in 7 days with a teammate for Brackeys Game Jam 2025.1 (2,000+ entries). It's set in an alternate 1902: you're a newly married private in the 'Big Boys' faction at war with the 'Wing Men', with friendly fire switched on. Features hand-drawn pixel art, physics-based gunplay, AI allies and enemies that aim and fight on their own, and branching dialogue where your choices and kills follow you from level to level."
+              data-engine="Godot 4"
               data-tech="GDScript, Aseprite, Photoshop"
               data-link="https://juffydev.itch.io/renegade"
             >
@@ -225,9 +225,9 @@
               data-type="game"
               data-title="A Lazy Game"
               data-logo="assets/lazy_game_icon.jpeg"
-              data-desc="A simple coin-collection game built in Unreal Engine 5 as a capstone project showing my learning of the engine and mechanics."
+              data-desc="A first-person coin-collection game built in Unreal Engine 5 as a capstone project while learning the engine. Coins are placed around a stylized grassy level by a spawner, and the game includes bomb props I modeled myself plus an on-screen UI. Building it taught me the core Unreal workflow: actors, Blueprints, input, materials, level design and importing my own Blender models."
               data-engine="Unreal Engine 5"
-              data-tech="C++, Blender"
+              data-tech="UE5 Blueprints, Blender"
               data-link="https://github.com/jayyant/A-Lazy-Game"
             >
               <img src="assets/lazy_game_icon.jpeg" class="sub-icon" alt="" />
@@ -238,7 +238,7 @@
               data-type="game"
               data-title="Giga Run"
               data-logo="assets/giga_run_icon.jpeg"
-              data-desc="A simple endless runner game built in Python using the Pygame library. Features procedural generation and is exported using PyInstaller."
+              data-desc="An endless runner built in Python with Pygame, starring the 'Gigachad' meme as the player and famous 'Wojak' drawings as the enemies. There's only one action, jumping, so the challenge comes from procedurally generated obstacles that keep the run unpredictable. Most of the art is my own, drawn in Photoshop, and the game is packaged as a standalone Windows .exe with PyInstaller, so no Python install is needed to play."
               data-engine="Pygame"
               data-tech="Python, PyInstaller"
               data-link="https://github.com/jayyant/Giga-Run"
@@ -528,6 +528,80 @@
                   type="video/mp4"
                 />
               </video>
+              <template class="pp-details">
+                <div class="pp-section">
+                  <h4 class="pp-heading">Overview</h4>
+                  <p>
+                    A standalone VR puzzle-platformer for Meta Quest 3, built in
+                    Unreal Engine 5 in a team of 2. You play an astronaut
+                    soldier stranded on a wrecked space station, fighting your
+                    way to a rescue ship in zero gravity. There's no walking:
+                    your shotgun's recoil is how you move.
+                  </p>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">Key Mechanics</h4>
+                  <ul>
+                    <li>
+                      Zero-gravity movement driven by weapon recoil, so every
+                      shot is both an attack and a jump
+                    </li>
+                    <li>
+                      Gravity glove for pulling floating objects and power cells
+                      towards you
+                    </li>
+                    <li>
+                      4 levels of environmental puzzles: keycard doors, power
+                      cells and sockets, laser gates and airlocks
+                    </li>
+                    <li>
+                      Hazards and enemies, including turrets and shock drones
+                    </li>
+                    <li>
+                      Hand tracking, plus controller haptics for each shotgun
+                      pump and shot
+                    </li>
+                  </ul>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">Tech Stack</h4>
+                  <div class="pp-tags">
+                    <span class="tech-tag">Unreal Engine 5</span>
+                    <span class="tech-tag">Blueprints</span>
+                    <span class="tech-tag">OpenXR</span>
+                    <span class="tech-tag">Niagara</span>
+                    <span class="tech-tag">Meta Quest 3</span>
+                    <span class="tech-tag">Blender</span>
+                    <span class="tech-tag">Photoshop</span>
+                  </div>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">Workflow</h4>
+                  <ul>
+                    <li>
+                      Prototyped movement and weapons in a test level, then
+                      built 4 levels from a shared template level
+                    </li>
+                    <li>
+                      Scripted all gameplay in Blueprints on top of an XR
+                      framework for grabbing, menus and input actions via OpenXR
+                    </li>
+                    <li>
+                      Built particle effects such as the gravity glove's beam in
+                      Niagara
+                    </li>
+                    <li>
+                      Optimized for the standalone headset: forward shading,
+                      Nanite and Lumen turned off, compressed ASTC textures and
+                      smaller texture sizes
+                    </li>
+                    <li>
+                      Automated the build with an Unreal Automation Tool script
+                      that outputs an APK ready to install on the headset
+                    </li>
+                  </ul>
+                </div>
+              </template>
 
               <span class="personal-project-title">Cosmic Recoil [VR]</span>
             </div>
@@ -542,17 +616,158 @@
                   type="video/mp4"
                 />
               </video>
+              <template class="pp-details">
+                <div class="pp-section">
+                  <h4 class="pp-heading">Overview</h4>
+                  <p>
+                    My first fully developed 3D title: a survival /
+                    psychological thriller / immersive sim built in Godot 4 in 2
+                    months. You work a shift in a data center where you have to
+                    finish your tasks and escape before time runs out.
+                  </p>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">Key Mechanics</h4>
+                  <ul>
+                    <li>
+                      In-world computer terminals the player can actually use to
+                      progress and uncover the story
+                    </li>
+                    <li>
+                      Video sequences played inside the game world as part of
+                      the story
+                    </li>
+                    <li>
+                      A time limit that keeps up the pressure while you work
+                      through your tasks
+                    </li>
+                    <li>
+                      Multiple scenes linked into one continuous gameplay flow
+                    </li>
+                  </ul>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">Tech Stack</h4>
+                  <div class="pp-tags">
+                    <span class="tech-tag">Godot 4</span>
+                    <span class="tech-tag">GDScript</span>
+                    <span class="tech-tag">Blender</span>
+                    <span class="tech-tag">Photoshop</span>
+                    <span class="tech-tag">Premiere Pro</span>
+                    <span class="tech-tag">Inkscape</span>
+                    <span class="tech-tag">BandLab</span>
+                  </div>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">Workflow</h4>
+                  <ul>
+                    <li>
+                      Designed every mechanic myself and scripted all gameplay
+                      in GDScript
+                    </li>
+                    <li>Modeled the data center and its props in Blender</li>
+                    <li>
+                      Made textures and 2D art in Photoshop, and the terminal UI
+                      graphics in Inkscape
+                    </li>
+                    <li>
+                      Edited the in-game video sequences in Premiere Pro, then
+                      brought them into Godot for in-world playback
+                    </li>
+                    <li>Produced the sound and music in BandLab</li>
+                  </ul>
+                </div>
+              </template>
 
               <span class="personal-project-title">Degrees to Death</span>
             </div>
             <div
               class="personal-project-card"
               data-title="Renegade"
-              data-desc="A 2D sidescrolling platformer RPG built in Godot. Features unique pixel art, physics-based shooting mechanics and a branching storyline. All character art is custom and made by me. Submitted to Brackeys' Game Jam 2024.1"
+              data-desc="A 2D sidescrolling platformer RPG built in Godot. Features unique pixel art, physics-based shooting mechanics and a branching storyline. All character art is custom and made by me. Submitted to Brackeys' Game Jam 2025.1"
             >
               <video muted loop playsinline preload="metadata">
                 <source src="assets/indie/renegade.mp4" type="video/mp4" />
               </video>
+              <template class="pp-details">
+                <div class="pp-section">
+                  <h4 class="pp-heading">Overview</h4>
+                  <p>
+                    A 2D side-scrolling action platformer RPG built in Godot 4
+                    in 7 days for Brackeys Game Jam 2025.1, a contest with over
+                    2,000 entries. Set in an alternate 1902, you're a newly
+                    married private in the "Big Boys" faction at war with the
+                    "Wing Men", and friendly fire is switched on.
+                  </p>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">My Role</h4>
+                  <p>
+                    Made in a team of 2. I handled gameplay, the RPG mechanics
+                    and all the character art; my teammate focused on gameplay
+                    and the platformer mechanics.
+                  </p>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">Key Mechanics</h4>
+                  <ul>
+                    <li>
+                      Enemy and ally AI that use raycast line of sight to find
+                      targets, aim, shoot and reload on their own
+                    </li>
+                    <li>
+                      Physics-based gunplay where stray bullets can hit your own
+                      side
+                    </li>
+                    <li>
+                      Branching dialogue with player choices, delivered through
+                      NPCs and an interaction menu
+                    </li>
+                    <li>
+                      Choices, enemy kills and friendly kills tracked across
+                      levels, so your actions follow you
+                    </li>
+                    <li>
+                      Levels alternate between platforming and RPG sections
+                    </li>
+                  </ul>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">Tech Stack</h4>
+                  <div class="pp-tags">
+                    <span class="tech-tag">Godot 4</span>
+                    <span class="tech-tag">GDScript</span>
+                    <span class="tech-tag">Aseprite</span>
+                    <span class="tech-tag">Photoshop</span>
+                  </div>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">Workflow</h4>
+                  <ul>
+                    <li>
+                      Kept the scope tight to finish a complete game in a 7-day
+                      jam
+                    </li>
+                    <li>
+                      Wrote ~1,500 lines of GDScript across 28 scripts, with
+                      game events (hits, reloads, interactions) linked through
+                      Godot's signal system
+                    </li>
+                    <li>
+                      Stored player stats in Godot Resources so they persist
+                      from one level to the next
+                    </li>
+                    <li>
+                      Drew character sprites and animations in Aseprite, with
+                      backgrounds and UI finished in Photoshop
+                    </li>
+                    <li>
+                      Built levels with tilemaps and layered parallax
+                      backgrounds
+                    </li>
+                  </ul>
+                </div>
+              </template>
 
               <span class="personal-project-title">Renegade</span>
             </div>
@@ -565,6 +780,53 @@
               <video muted loop playsinline preload="metadata">
                 <source src="assets/indie/lazygame.mp4" type="video/mp4" />
               </video>
+              <template class="pp-details">
+                <div class="pp-section">
+                  <h4 class="pp-heading">Overview</h4>
+                  <p>
+                    An experimental first-person coin-collection game built in
+                    Unreal Engine 5 as a capstone project while I was learning
+                    the engine.
+                  </p>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">Key Mechanics</h4>
+                  <ul>
+                    <li>
+                      A spawner that places coins around the level to collect
+                    </li>
+                    <li>Bomb props built from my own modeled parts</li>
+                    <li>A custom on-screen UI</li>
+                    <li>A stylized grassy level</li>
+                  </ul>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">Tech Stack</h4>
+                  <div class="pp-tags">
+                    <span class="tech-tag">Unreal Engine 5</span>
+                    <span class="tech-tag">Blueprints</span>
+                    <span class="tech-tag">Blender</span>
+                  </div>
+                </div>
+                <div class="pp-section">
+                  <h4 class="pp-heading">Workflow</h4>
+                  <ul>
+                    <li>
+                      Started from Unreal's first-person template to learn how
+                      input, the player character and the camera fit together
+                    </li>
+                    <li>Scripted the coin spawner and bombs as Blueprints</li>
+                    <li>
+                      Modeled the bomb in separate parts (base, fuse and wire)
+                      in Blender and imported it with its materials
+                    </li>
+                    <li>
+                      Dressed the level with stylized grass assets from Fab and
+                      prototyping materials
+                    </li>
+                  </ul>
+                </div>
+              </template>
               <span class="personal-project-title"
                 >A Lazy Game [Unreal Engine 5]</span
               >
@@ -704,7 +966,7 @@
         <video id="video-popup-player" controls playsinline></video>
         <div id="video-popup-body">
           <h3 id="video-popup-title"></h3>
-          <p id="video-popup-desc"></p>
+          <div id="video-popup-desc"></div>
         </div>
       </div>
     </div>
